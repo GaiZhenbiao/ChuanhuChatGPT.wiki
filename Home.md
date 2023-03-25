@@ -11,7 +11,7 @@
 
 参见：[[使用教程]]
 
-为了照顾小白用户，这里写出了更加详细的安装教程。
+为了照顾小白用户，这里写出了更加详细的安装教程。（还没写好）
 
 ## 常见问题
 
@@ -25,7 +25,7 @@
 - 前往 GitHub Issues [检索同类反馈](https://github.com/GaiZhenbiao/ChuanhuChatGPT/issues?q=)
 - 前往 GitHub Discussions [发起讨论](https://github.com/GaiZhenbiao/ChuanhuChatGPT/discussions/new/)
 - 前往 GitHub Issues [报告问题或故障](https://github.com/GaiZhenbiao/ChuanhuChatGPT/issues/new/choose)
-- 前往 GitHub Issues [请求新功能](https://github.com/GaiZhenbiao/ChuanhuChatGPT/issues/new?labels=feature+request&template=feature-request.md&title=%5B功能请求%5D+简明描述你想要增加的功能)
+- 前往 GitHub Issues [请求新功能](https://github.com/GaiZhenbiao/ChuanhuChatGPT/issues/new?labels=feature+request&template=feature-request.yml&title=%5B功能请求%5D%3A+)
 
 我们欢迎您为项目做出贡献。如果您希望帮助开发，请参考[[贡献指南]]。
 
