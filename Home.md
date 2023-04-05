@@ -19,7 +19,9 @@
 
 ## 反馈与贡献
 
-如果您在使用过程中遇到任何问题，请优先考虑：
+我们欢迎任何形式的贡献！这是一份简短的社区贡献指南：[如何做出贡献？](https://github.com/GaiZhenbiao/ChuanhuChatGPT/blob/main/.github/CONTRIBUTING.md)
+
+如果您在使用过程中遇到任何问题，在反馈前，可以优先考虑：
 
 - 在本 wiki 的[[常见问题]]中查找您的问题
 - 前往 GitHub Issues [检索同类反馈](https://github.com/GaiZhenbiao/ChuanhuChatGPT/issues?q=)
@@ -27,6 +29,6 @@
 - 前往 GitHub Issues [报告问题或故障](https://github.com/GaiZhenbiao/ChuanhuChatGPT/issues/new/choose)
 - 前往 GitHub Issues [请求新功能](https://github.com/GaiZhenbiao/ChuanhuChatGPT/issues/new?labels=feature+request&template=feature-request.yml&title=%5B功能请求%5D%3A+)
 
-我们欢迎您为项目做出贡献。如果您希望帮助开发，请参考[[贡献指南]]。
+如果您有能力并希望帮助开发，那再好不过了！请参考[[提交代码指南|贡献指南]]。
 
 更多细节请查看 wiki 目录进入具体页面查看。
