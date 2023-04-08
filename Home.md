@@ -3,7 +3,8 @@
 **特色功能**：
 
 实时回复 / 无限对话 / 保存对话记录 / 预设Prompt集 / 联网搜索 / 根据文件回答 <br />
-渲染LaTeX / 渲染表格 / 渲染代码 / 代码高亮 / 自定义api-URL / “小而美”的体验 / Ready for GPT-4
+渲染LaTeX / 渲染表格 / 渲染代码 / 代码高亮 / 自动亮暗色切换 / 自适应输入框高度 / “小而美”的体验 <br />
+自定义api-URL / 自定义 Proxy / 多API Key均衡负载 / 适配GPT-4
 
 **以下内容仅仅是一些精简的描述。如果您想了解更多细节，请您点击相关的超链接。**
 
@@ -30,5 +31,13 @@
 - 前往 GitHub Issues [请求新功能](https://github.com/GaiZhenbiao/ChuanhuChatGPT/issues/new?labels=feature+request&template=feature-request.yml&title=%5B功能请求%5D%3A+)
 
 如果您有能力并希望帮助开发，那再好不过了！请参考[[提交代码指南|贡献指南]]。
+
+## 使用许可、二次开发与引用
+
+**川虎ChatGPT** 基于GPL3.0协议开源，您被允许在GNU通用公共许可协议的约束下对其进行再发布及修改。
+
+参见：[[使用许可]]
+
+-----
 
 更多细节请查看 wiki 目录进入具体页面查看。
