@@ -1,18 +1,18 @@
-**[川虎ChatGPT](https://github.com/GaiZhenbiao/ChuanhuChatGPT)** 为 ChatGPT API 提供了一个轻快好用的 Web 图形界面。
+**[川虎Chat](https://github.com/GaiZhenbiao/ChuanhuChatGPT)** (Chuanhu Chat)[<sup id="footnote-1">1</sup>](#fn1) 为 ChatGPT/ChatGLM/LLaMA等多种LLM提供了一个轻快好用的Web图形界面。
 
 **特色功能**：
 
-实时回复 / 无限对话 / 保存对话记录 / 预设Prompt集 / 联网搜索 / 根据文件回答 <br />
-渲染LaTeX / 渲染表格 / 渲染代码 / 代码高亮 / 自动亮暗色切换 / 自适应输入框高度 / “小而美”的体验 <br />
-自定义api-URL / 自定义 Proxy / 多API Key均衡负载 / 适配GPT-4
+实时回复 / 无限对话 / 保存对话 / 预设Prompt集 / 联网搜索 / 根据文件回答 <br />
+渲染LaTeX / 渲染表格 / 代码高亮 / 自动亮暗色切换 / 自适应界面 / “小而美”的体验 <br />
+自定义api-Host / 多参数可调 / 多API Key均衡负载 / 多用户显示 / 适配GPT-4 / 支持本地部署LLM
 
 **以下内容仅仅是一些精简的描述。如果您想了解更多细节，请您点击相关的超链接。**
+
+更多细节请查看 wiki 目录进入具体页面查看。
 
 ## 使用教程
 
 参见：[[使用教程]]
-
-为了照顾小白用户，这里写出了更加详细的安装教程。（还没写好）
 
 ## 常见问题
 
@@ -34,10 +34,10 @@
 
 ## 使用许可、二次开发与引用
 
-**川虎ChatGPT** 基于GPL3.0协议开源，您被允许在GNU通用公共许可协议的约束下对其进行再发布及修改。
+**川虎Chat** 基于GPL3.0协议开源，您被允许在GNU通用公共许可协议的约束下对其进行再发布及修改。
 
 参见：[[使用许可]]
 
 -----
 
-更多细节请查看 wiki 目录进入具体页面查看。
+<span id="fn1"></span> 本项目原名为“川虎ChatGPT”，自V3起加入了其他LLM支持，改名为“川虎Chat”。[↩︎](#footnote-1)
