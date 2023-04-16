@@ -40,4 +40,4 @@
 
 -----
 
-<span id="fn1"></span> 本项目原名为“川虎ChatGPT”，自V3起加入了其他LLM支持，改名为“川虎Chat”。[↩︎](#footnote-1)
+1. <span id="fn1"></span> 本项目原名为“川虎ChatGPT”，自V3起加入了其他LLM支持，改名为“川虎Chat”。[↩︎](#footnote-1)
