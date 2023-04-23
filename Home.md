@@ -1,10 +1,22 @@
-**[川虎Chat](https://github.com/GaiZhenbiao/ChuanhuChatGPT)** (Chuanhu Chat)[<sup id="footnote-1">1</sup>](#fn1) 为 ChatGPT/ChatGLM/LLaMA等多种LLM提供了一个轻快好用的Web图形界面。
+**[川虎Chat](https://github.com/GaiZhenbiao/ChuanhuChatGPT)** (Chuanhu Chat)[<sup id="footnote-1">1</sup>](#fn1) 为 ChatGPT / ChatGLM / LLaMA / StableLM / MOSS 等多种 LLM 提供了一个轻快好用的Web图形界面。
 
 **特色功能**：
 
-实时回复 / 无限对话 / 保存对话 / 预设Prompt集 / 联网搜索 / 根据文件回答 <br />
+流式传输 / 无限对话 / 保存对话 / 预设Prompt集 / 联网搜索 / 根据文件回答 <br />
 渲染LaTeX / 渲染表格 / 代码高亮 / 自动亮暗色切换 / 自适应界面 / “小而美”的体验 <br />
-自定义api-Host / 多参数可调 / 多API Key均衡负载 / 多用户显示 / 适配GPT-4 / 支持本地部署LLM
+自定义api-Host / 多参数可调 / 多API Key均衡负载 / 多用户显示 / 适配GPT-4 / 支持本地部署LLM <br />
+
+**支持的大语言模型**：
+- [ChatGPT](https://chat.openai.com) ([GPT-4](https://openai.com/product/gpt-4))
+- [ChatGLM](https://github.com/THUDM/ChatGLM-6B)
+- [LLaMA](https://github.com/facebookresearch/llama)
+- [StableLM](https://github.com/Stability-AI/StableLM)
+- [MOSS](https://github.com/OpenLMLab/MOSS)
+
+**支持的其他模型**：
+- [XMChat](https://github.com/MILVLG/xmchat)
+
+<br />
 
 **以下内容仅仅是一些精简的描述。如果您想了解更多细节，请您点击相关的超链接。**
 
