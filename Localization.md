@@ -5,7 +5,7 @@
 
 To translate **Chuanhu Chat** to another language:
 - Fork the main branch
-- Make a branch for the new translation as follows: `translation-xx_YY` where `xx_YY` is the language code (ex: en-US, ja_JP, ...)
+- Make a branch for the new translation as follows: `translation-xx_YY` where `xx_YY` is the language code (ex: en_US, ja_JP, ...)
 - Add a new localization `.json` file in the `local` folder (You can make a copy of `en_US.json` and rename it to your language code)
 - Happy translating
 - Write a pull request on GitHub
