@@ -54,11 +54,21 @@
 
 如果您有能力并希望帮助开发，那再好不过了！请参考[[提交代码指南|贡献指南]]。
 
+> Note
+> 
+> We would greatly appreciate it if you could help contribute a translation. Please refer to [[Localization]] page for more information.
+
 ## 使用许可、二次开发与引用
 
 **川虎Chat** 基于GPL3.0协议开源，您被允许在GNU通用公共许可协议的约束下对其进行再发布及修改。
 
 参见：[[使用许可]]
+
+## 更新日志
+
+该页面列出了 **川虎Chat** 截至目前的所有历史版本和提交。
+
+参见：[[更新日志]]
 
 -----
 
