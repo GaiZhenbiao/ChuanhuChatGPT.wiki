@@ -7,16 +7,17 @@
 一键复制代码 / 一键复制输出 / 一键切换markdown渲染显示 / 自动保存历史 / 显示用量 <br />
 自定义api-Host / 多参数可调 / 多API Key均衡负载 / 多用户显示 / 适配GPT-4 / 支持本地部署LLM <br />
 
-**支持的大语言模型**：
+**支持通过API调用的大语言模型**：
 - [ChatGPT](https://chat.openai.com) ([GPT-4](https://openai.com/product/gpt-4))
+- [Inspur Yuan 1.0](https://air.inspur.com/home)
+- [MiniMax](https://api.minimax.chat/)
+- [XMChat](https://github.com/MILVLG/xmchat)
+
+**支持本地部署使用的大语言模型**：
 - [ChatGLM](https://github.com/THUDM/ChatGLM-6B)
 - [LLaMA](https://github.com/facebookresearch/llama)
 - [StableLM](https://github.com/Stability-AI/StableLM)
 - [MOSS](https://github.com/OpenLMLab/MOSS)
-- [MiniMax](https://api.minimax.chat/)
-
-**支持的其他模型**：
-- [XMChat](https://github.com/MILVLG/xmchat)
 
 <br />
 
