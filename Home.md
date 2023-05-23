@@ -13,6 +13,7 @@
 - [LLaMA](https://github.com/facebookresearch/llama)
 - [StableLM](https://github.com/Stability-AI/StableLM)
 - [MOSS](https://github.com/OpenLMLab/MOSS)
+- [MiniMax](https://api.minimax.chat/)
 
 **支持的其他模型**：
 - [XMChat](https://github.com/MILVLG/xmchat)
