@@ -2,6 +2,7 @@
 
 - English, by [ina111](https://github.com/ina111)
 - Japanese, by [ina111](https://github.com/ina111)
+- Korean, by [2p990i9hpral](https://github.com/2p990i9hpral)
 
 To translate **Chuanhu Chat** to another language:
 - Fork the main branch
