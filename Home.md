@@ -1,27 +1,17 @@
-**[川虎Chat](https://github.com/GaiZhenbiao/ChuanhuChatGPT)** (Chuanhu Chat)[<sup id="footnote-1">1</sup>](#fn1) 为 ChatGPT / ChatGLM / LLaMA / StableLM / MOSS 等多种 LLM 提供了一个轻快好用的Web图形界面。
+**[川虎Chat](https://github.com/GaiZhenbiao/ChuanhuChatGPT)** (Chuanhu Chat)[<sup id="footnote-1">1</sup>](#fn1) 为 ChatGPT / ChatGLM / LLaMA / StableLM / MOSS 等多种 LLM 提供了一个轻快好用的Web图形界面和众多附加功能。
 
-**特色功能**：
 
-流式传输 / 无限对话 / 保存对话 / 预设Prompt集 / 联网搜索 / 根据文件回答 <br />
-渲染LaTeX / 渲染表格 / 代码高亮 / 自动亮暗色切换 / 自适应界面 / “小而美”的体验 <br />
-一键复制代码 / 一键复制输出 / 一键切换markdown渲染显示 / 自动保存历史 / 显示用量 <br />
-自定义api-base / 多参数可调 / 多API Key均衡负载 / 多用户显示 / 适配GPT-4 / 支持本地部署LLM <br />
-
-**支持通过API调用的大语言模型**：
-- [ChatGPT](https://chat.openai.com) ([GPT-4](https://openai.com/product/gpt-4))
-- [Google PaLM](https://developers.generativeai.google/products/palm)
-- [Inspur Yuan 1.0](https://air.inspur.com/home)
-- [MiniMax](https://api.minimax.chat/)
-- [XMChat](https://github.com/MILVLG/xmchat)
-
-**支持本地部署使用的大语言模型**：
-- [ChatGLM](https://github.com/THUDM/ChatGLM-6B) ([ChatGLM2](https://github.com/THUDM/ChatGLM2-6B))
-- [LLaMA](https://github.com/facebookresearch/llama)
-- [StableLM](https://github.com/Stability-AI/StableLM)
-- [MOSS](https://github.com/OpenLMLab/MOSS)
-
-**自主运行模式**：
-- **[川虎助理](https://github.com/GaiZhenbiao/ChuanhuChatGPT/wiki/使用教程#使用-川虎助理-与-川虎助理Pro)**（**[川虎助理 Pro](https://github.com/GaiZhenbiao/ChuanhuChatGPT/wiki/使用教程#使用-川虎助理-与-川虎助理Pro)**）
+**目前支持模型**：
+| API 调用模型 | 备注 | 本地部署模型 | 备注 |
+| :---: | --- | :---: | --- |
+| [ChatGPT(GPT-4)](https://chat.openai.com) | 支持微调 gpt-3.5 | [ChatGLM](https://github.com/THUDM/ChatGLM-6B) ([ChatGLM2](https://github.com/THUDM/ChatGLM2-6B)) |
+| [Azure OpenAI](https://azure.microsoft.com/en-us/products/ai-services/openai-service) |  | [LLaMA](https://github.com/facebookresearch/llama) | 支持 Lora 模型 
+| [Google PaLM](https://developers.generativeai.google/products/palm) | 不支持流式传输 | [StableLM](https://github.com/Stability-AI/StableLM)
+| [讯飞星火认知大模型](https://xinghuo.xfyun.cn) |  | [MOSS](https://github.com/OpenLMLab/MOSS)
+| [Inspur Yuan 1.0](https://air.inspur.com/home) |  | 
+| [MiniMax](https://api.minimax.chat/) | 
+| [XMChat](https://github.com/MILVLG/xmchat) | 不支持流式传输
+| [Midjourney](https://www.midjourney.com/) | 不支持流式传输
 
 <br />
 
@@ -60,7 +50,7 @@
 
 如果您有能力并希望帮助开发，那再好不过了！请参考[[提交代码指南|贡献指南]]。
 
-> Note
+> **Note**
 > 
 > We would greatly appreciate it if you could help contribute a translation. Please refer to [[Localization]] page for more information.
 
@@ -78,4 +68,4 @@
 
 -----
 
-1. <span id="fn1"></span> 本项目原名为“川虎ChatGPT”，自V3起加入了其他LLM支持，改名为“川虎Chat”。[↩︎](#footnote-1)
+1. <span id="fn1"></span> 本项目原名为“川虎ChatGPT”，自V3起加入了其他LLM支持，改名为“**川虎Chat**”。<br>（我们还发现很多用户习惯使用“~~川虎GPT~~”等类似的错误名称，但项目其实叫“**川虎Chat**”。）[↩︎](#footnote-1)
