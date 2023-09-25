@@ -5,6 +5,7 @@
 - Korean, by [2p990i9hpral](https://github.com/2p990i9hpral)
 - Swedish, by [PedroGruvhagen](https://github.com/PedroGruvhagen)
 - Russian, by [bropines](https://github.com/bropines)
+- Vietnamese, by [toantranct](https://github.com/toantranct)
 
 > **Note:** <br />
 > Our development team will also use translation software and ChatGPT to supplement the translations of corresponding languages when adding or adjusting features. If there is anything inappropriate, welcome to submit issue and pull request.
