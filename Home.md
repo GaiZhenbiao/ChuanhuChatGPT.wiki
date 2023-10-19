@@ -12,6 +12,7 @@
 | [MiniMax](https://api.minimax.chat/) | 
 | [XMChat](https://github.com/MILVLG/xmchat) | 不支持流式传输
 | [Midjourney](https://www.midjourney.com/) | 不支持流式传输
+| [Claude](https://www.anthropic.com/) | 
 
 <br />
 
