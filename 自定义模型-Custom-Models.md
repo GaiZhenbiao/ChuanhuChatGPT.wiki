@@ -1,7 +1,9 @@
-川虎Chat允许用户添加自定义模型。例如，如果你使用Ollama本地部署了大模型推理服务，你就可以使用此功能创建一个自定义模型，设置`api_host`、`model_name`字段，即可通过川虎Chat使用该模型。你也可以设置不同的`system` prompt等参数，快速使用自定义模型，例如翻译文本。自定义模型以JSON字典的格式存储于`config.json`的`extra_model_metadata`字段，键（key）为自定义模型的名称，值为模型参数的字典。例如：
+川虎Chat允许用户添加自定义模型。例如，如果你在本地使用Ollama部署了大型模型推理服务，你便可以利用这一功能创建自定义模型，设置`api_host`和`model_name`字段，从而通过川虎Chat利用该模型。你还可以设定不同的`system`提示等参数，以快速利用自定义模型进行例如文本翻译等任务。自定义模型以JSON字典的格式储存在`config.json`的`extra_model_metadata`字段中，其中键（key）为自定义模型的名称，值为模型参数的字典。例如：
+
+Chuanhu Chat permits users to integrate custom models. For instance, should you deploy a large-scale model inference service locally utilizing Ollama, you can harness this feature to craft a custom model, specifying the `api_host` and `model_name` fields, thereby employing the model through Chuanhu Chat. Additionally, you may set various `system` prompts and other parameters to swiftly utilize your custom model for tasks such as text translation. Custom models are stored in the `config.json` file under the `extra_model_metadata` field in the format of a JSON dictionary, where the key represents the name of the custom model and the value is a dictionary of the model's parameters. For example:
 ```json
 {
-...（config.json中的其他内容）
+...（config.json中的其他内容 Regarding the other content in config.json）
 
     "extra_model_metadata": {
         "My Chat Model": {
@@ -17,7 +19,7 @@
 }
 ```
 
-| Key             | Description                                                                                   |
+| 键             | 描述                                                                                   |
 |-----------------|-----------------------------------------------------------------------------------------------|
 | `repo_id`       | HuggingFace 仓库ID，适用于从HuggingFace下载然后在本地运行的模型。                  |
 | `filelist`      | 要从仓库下载的文件列表，现在只支持 .gguf 文件                                                   |
@@ -40,12 +42,43 @@
 | `logit_bias`    | 在模型生成过程中对某些token加权                                                                   |
 | `metadata`      | 模型的附加元数据                                                                                |
 
+| Key                | Description                                                                                                         |
+|--------------------|---------------------------------------------------------------------------------------------------------------------|
+| `repo_id`          | The repository ID for HuggingFace, designed for downloading and locally running models.                              |
+| `filelist`         | A list of files to be downloaded from the repository, currently only supports .gguf files.                           |
+| `model_name`       | The operational name of the model within the API service, as opposed to its display name.                            |
+| `description`      | A description of the model, displayed when there are no messages in the chat area.                                   |
+| `model_type`       | The type of model, which dictates the model's behavior. If not specified, it will be inferred from the model name.  |
+| `multimodal`       | Specifies whether the model is multimodal.                                                                           |
+| `api_host`         | The host for the model's API.                                                                                        |
+| `api_key`          | The API key for the model's API.                                                                                     |
+| `system`           | System prompts for the model.                                                                                        |
+| `token_limit`      | The size of the context window.                                                                                      |
+| `single_turn`      | Indicates whether a single-turn dialogue is enabled.                                                                |
+| `temperature`      | The temperature setting used during model generation.                                                                |
+| `top_p`            | Controls the top_p of the model, considering the probability of the top percentile samples during extraction.        |
+| `n_choices`        | The number of options generated, usually does not require setting.                                                   |
+| `stop`             | The character or sequence that stops generation.                                                                     |
+| `max_generation`   | The maximum token limit per generation.                                                                              |
+| `presence_penalty` | Increases the penalty for tokens that have already appeared.                                                         |
+| `frequency_penalty`| Increases the penalty for repeated vocabulary in the output.                                                         |
+| `logit_bias`       | Applies weighting to certain tokens during the generation process.                                                   |
+| `metadata`         | Additional metadata associated with the model.                                                                       |
+
 在添加自定义模型之后，你还需要在`extra_models`列表字段增加自定义模型的名称。或者，设置`available_models`字段。例如：
+
+Upon integrating your custom models, you must enrich the `extra_models` list field with the names of the custom models or alternatively, configure the `available_models` field. For instance:
 ```json
 "available_models": ["GPT3.5 Turbo", "GPT4 Turbo", "GPT4 Vision"], // 可用的模型列表，将覆盖默认的可用模型列表
 "extra_models": ["模型名称3", "模型名称4", ...], // 额外的模型，将添加到可用的模型列表之后
 ```
+```json
+"available_models": ["GPT3.5 Turbo", "GPT4 Turbo", "GPT4 Vision"], // This list of available models supersedes the default roster of accessible models
+"extra_models": ["Model Name 3", "Model Name 4", ...], // These additional models will be appended to the catalog of available models
+```
 内置的模型和元数据如下，其中有一些没有出现在默认的模型列表中，可以自行添加：
+
+The built-in models and the corresponding metadata, some of which are not included in the default model list, are available for manual inclusion:
 ```json
 {
     "Llama-2-7B":{
