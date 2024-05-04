@@ -18,7 +18,7 @@ Chuanhu Chat permits users to integrate custom models. For instance, should you 
     },
 }
 ```
-其中`model_type`为自定义模型使用的API格式，例如与OpenAI Chat模型相同，就应该设置为`OpenAIVision`。所有OpenAI Chat模型都应该使用`OpenAIVision`类型。如果支持多模态能力，应该把`multimodal`设置为`true`。支持的所有类型为：OpenAI、ChatGLM、LLaMA、XMChat、StableLM、MOSS、YuanAI、Minimax、ChuanhuAgent、GooglePaLM、LangchainChat、Midjourney、Spark、OpenAIInstruct、Claude、Qwen、OpenAIVision、ERNIE、DALLE3、GoogleGemini、GoogleGemma、Ollama、Groq。
+其中`model_type`为自定义模型使用的API格式，例如与OpenAI Chat模型相同，就应该设置为`OpenAIVision`。所有OpenAI Chat模型都应该使用`OpenAIVision`类型。如果支持多模态能力，应该把`multimodal`设置为`true`。支持的所有类型为：ChatGLM、LLaMA、XMChat、StableLM、MOSS、YuanAI、Minimax、ChuanhuAgent、GooglePaLM、LangchainChat、Midjourney、Spark、OpenAIInstruct、Claude、Qwen、OpenAIVision、ERNIE、DALLE3、GoogleGemini、GoogleGemma、Ollama、Groq。
 
 以下是所有支持的设置项：
 
@@ -30,7 +30,7 @@ Chuanhu Chat permits users to integrate custom models. For instance, should you 
 | `description`   | 模型描述，在聊天区无消息时显示                                                             |
 | `model_type`    | 模型类型，用于决定模型的行为。如果未设置，将从模型名称推断模型类型                                |
 | `multimodal`    | 模型是否为多模态                                                                               |
-| `api_host`      | 模型API的api_host                                                                               |
+| `api_host`      | 模型API的api_host，支持的模型类型为`XMChat`、`OpenAIInstruct`、`Claude`、`OpenAIVision`、`DALLE3`、`Groq`，暂不支持的模型为`YuanAI`、`Minimax`、`ChuanhuAgent`、`GooglePaLM`、`Midjourney`、`Spark`、`ERNIE`、`GoogleGemini`、`Ollama`。未来会让更多模型支持此设置项。|
 | `api_key`       | 模型API的API密钥                                                                                |
 | `system`        | 模型的系统提示                                                                                 |
 | `token_limit`   | 上下文窗口大小                                                                                 |
@@ -45,7 +45,7 @@ Chuanhu Chat permits users to integrate custom models. For instance, should you 
 | `logit_bias`    | 在模型生成过程中对某些token加权                                                                   |
 | `metadata`      | 模型的附加元数据                                                                                |
 
-The `model_type` parameter designates the API format used in custom models; for instance, if it is similar to the OpenAI Chat model, then it should be configured as `OpenAIVision`. Every OpenAI Chat model must employ the `OpenAIVision` type. If the model supports multimodal functionalities, then `multimodal` should be set to `true`. The range of supported types includes: OpenAI, ChatGLM, LLaMA, XMChat, StableLM, MOSS, YuanAI, Minimax, ChuanhuAgent, GooglePaLM, LangchainChat, Midjourney, Spark, OpenAIInstruct, Claude, Qwen, OpenAIVision, ERNIE, DALLE3, GoogleGemini, GoogleGemma, Ollama, Groq.
+The `model_type` parameter designates the API format used in custom models; for instance, if it is similar to the OpenAI Chat model, then it should be configured as `OpenAIVision`. Every OpenAI Chat model must employ the `OpenAIVision` type. If the model supports multimodal functionalities, then `multimodal` should be set to `true`. The range of supported types includes: ChatGLM, LLaMA, XMChat, StableLM, MOSS, YuanAI, Minimax, ChuanhuAgent, GooglePaLM, LangchainChat, Midjourney, Spark, OpenAIInstruct, Claude, Qwen, OpenAIVision, ERNIE, DALLE3, GoogleGemini, GoogleGemma, Ollama, Groq.
 
 Here are all the applicable configuration settings:
 
@@ -57,7 +57,7 @@ Here are all the applicable configuration settings:
 | `description`      | A description of the model, displayed when there are no messages in the chat area.                                   |
 | `model_type`       | The type of model, which dictates the model's behavior. If not specified, it will be inferred from the model name.  |
 | `multimodal`       | Specifies whether the model is multimodal.                                                                           |
-| `api_host`         | The host for the model's API.                                                                                        |
+| `api_host`         | The API host for the model supports types such as 'XMChat', 'OpenAIInstruct', 'Claude', 'OpenAIVision', 'DALLE3', and 'Groq', while it does not currently support models such as 'YuanAI', 'Minimax', 'ChuanhuAgent', 'GooglePaLM', 'Midjourney', 'Spark', 'ERNIE', 'GoogleGemini', and 'Ollama'. In the future, this setting will accommodate more models.                                                                                        |
 | `api_key`          | The API key for the model's API.                                                                                     |
 | `system`           | System prompts for the model.                                                                                        |
 | `token_limit`      | The size of the context window.                                                                                      |
