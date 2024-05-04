@@ -18,6 +18,9 @@ Chuanhu Chat permits users to integrate custom models. For instance, should you 
     },
 }
 ```
+其中`model_type`为自定义模型使用的API格式，例如与OpenAI Chat模型相同，就应该设置为`OpenAIVision`。所有OpenAI Chat模型都应该使用`OpenAIVision`类型。如果支持多模态能力，应该把`multimodal`设置为`true`。支持的所有类型为：OpenAI、ChatGLM、LLaMA、XMChat、StableLM、MOSS、YuanAI、Minimax、ChuanhuAgent、GooglePaLM、LangchainChat、Midjourney、Spark、OpenAIInstruct、Claude、Qwen、OpenAIVision、ERNIE、DALLE3、GoogleGemini、GoogleGemma、Ollama、Groq。
+
+以下是所有支持的设置项：
 
 | 键             | 描述                                                                                   |
 |-----------------|-----------------------------------------------------------------------------------------------|
@@ -41,6 +44,10 @@ Chuanhu Chat permits users to integrate custom models. For instance, should you 
 | `frequency_penalty` | 输出中重复词汇的产生会增加惩罚                                                                  |
 | `logit_bias`    | 在模型生成过程中对某些token加权                                                                   |
 | `metadata`      | 模型的附加元数据                                                                                |
+
+The `model_type` parameter designates the API format used in custom models; for instance, if it is similar to the OpenAI Chat model, then it should be configured as `OpenAIVision`. Every OpenAI Chat model must employ the `OpenAIVision` type. If the model supports multimodal functionalities, then `multimodal` should be set to `true`. The range of supported types includes: OpenAI, ChatGLM, LLaMA, XMChat, StableLM, MOSS, YuanAI, Minimax, ChuanhuAgent, GooglePaLM, LangchainChat, Midjourney, Spark, OpenAIInstruct, Claude, Qwen, OpenAIVision, ERNIE, DALLE3, GoogleGemini, GoogleGemma, Ollama, Groq.
+
+Here are all the applicable configuration settings:
 
 | Key                | Description                                                                                                         |
 |--------------------|---------------------------------------------------------------------------------------------------------------------|
