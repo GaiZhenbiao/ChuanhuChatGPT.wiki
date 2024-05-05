@@ -1,6 +1,6 @@
-川虎Chat允许用户添加自定义模型。例如，如果你在本地使用Ollama部署了大型模型推理服务，你便可以利用这一功能创建自定义模型，设置`api_host`和`model_name`字段，从而通过川虎Chat利用该模型。你还可以设定不同的`system`提示等参数，以快速利用自定义模型进行例如文本翻译等任务。自定义模型以JSON字典的格式储存在`config.json`的`extra_model_metadata`字段中，其中键（key）为自定义模型的名称，值为模型参数的字典。例如：
+川虎Chat允许用户添加自定义模型。例如，如果你在本地使用Ollama部署了大型模型推理服务，你便可以利用这一功能创建自定义模型，设置`api_host`和`model_name`字段，从而通过川虎Chat利用该模型。你还可以设定不同的`system`提示等参数，以快速利用自定义模型进行例如文本翻译等任务。自定义模型以JSON字典的格式储存在`config.json`的`extra_model_metadata`字段中，其中键（key）为自定义模型的显示名称，值为模型参数的字典。例如：
 
-Chuanhu Chat permits users to integrate custom models. For instance, should you deploy a large-scale model inference service locally utilizing Ollama, you can harness this feature to craft a custom model, specifying the `api_host` and `model_name` fields, thereby employing the model through Chuanhu Chat. Additionally, you may set various `system` prompts and other parameters to swiftly utilize your custom model for tasks such as text translation. Custom models are stored in the `config.json` file under the `extra_model_metadata` field in the format of a JSON dictionary, where the key represents the name of the custom model and the value is a dictionary of the model's parameters. For example:
+Chuanhu Chat permits users to integrate custom models. For instance, should you deploy a large-scale model inference service locally utilizing Ollama, you can harness this feature to craft a custom model, specifying the `api_host` and `model_name` fields, thereby employing the model through Chuanhu Chat. Additionally, you may set various `system` prompts and other parameters to swiftly utilize your custom model for tasks such as text translation. Custom models are stored in the `config.json` file under the `extra_model_metadata` field in the format of a JSON dictionary, where the key represents the display name of the custom model and the value is a dictionary of the model's parameters. For example:
 ```json
 {
 ...（config.json中的其他内容 Regarding the other content in config.json）
@@ -72,9 +72,9 @@ Here are all the applicable configuration settings:
 | `logit_bias`       | Applies weighting to certain tokens during the generation process.                                                   |
 | `metadata`         | Additional metadata associated with the model.                                                                       |
 
-在添加自定义模型之后，你还需要在`extra_models`列表字段增加自定义模型的名称。或者，设置`available_models`字段。例如：
+在添加自定义模型之后，你还需要在`extra_models`列表字段增加自定义模型的名称。或者，设置`available_models`字段。注意，在`extra_models`字段或`available_models`填写的的应该是模型的显示名称，例如示例中的`My Chat Model`，而不是设置项目中的`model_name`字段中的值。例如：
 
-Upon integrating your custom models, you must enrich the `extra_models` list field with the names of the custom models or alternatively, configure the `available_models` field. For instance:
+Upon integrating your custom models, you must enrich the `extra_models` list field with the names of the custom models or alternatively, configure the `available_models` field. Please note that in the `extra_models` or `available_models` fields, one should input the display name of the model—for instance, `My Chat Model` as illustrated in the example—rather than the value found in the `model_name` field of the config. For instance:
 ```json
 "available_models": ["GPT3.5 Turbo", "GPT4 Turbo", "GPT4 Vision"], // 可用的模型列表，将覆盖默认的可用模型列表
 "extra_models": ["模型名称3", "模型名称4", ...], // 额外的模型，将添加到可用的模型列表之后
